@@ -1,0 +1,10 @@
+region,period,indicator,value,unit
+North,2024-01,employment,8200,persons
+North,2025-01,employment,8410,persons
+North,2025-02,employment,8460,persons
+South,2024-01,employment,6100,persons
+South,2025-01,employment,6030,persons
+North,2024-01,businesses,390,establishments
+North,2025-01,businesses,402,establishments
+South,2024-01,businesses,310,establishments
+South,2025-01,businesses,314,establishments
